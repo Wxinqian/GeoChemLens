@@ -1,0 +1,70 @@
+地镜 GeoChemLens 软件许可协议 1.0
+
+Copyright (c) 2026 StrataLab contributors
+Copyright (c) 2026 GeoChemLens contributors
+
+一、适用范围与免费使用
+
+本协议适用于随附本协议的地镜（GeoChemLens）源代码、可执行程序及配套文档中，权利人有权按本协议许可的部分。权利人授予用户非独占、全球范围的许可，允许为个人非商业使用、学术研究、教学、政府公务及其他非营利用途免费下载、安装、运行、复制和修改本软件。涉及商业用途的，适用第四条。
+
+用户可以在论文、学位论文、教学材料及研究报告中使用和发表分析结果与图表。支付出版费或在商业出版社出版学术成果本身不属于软件转售。权利人不因本协议取得用户数据或研究成果的权利。建议在发表研究成果时注明 GeoChemLens 及所用版本。
+
+二、免费分享与修改
+
+允许免费分享原版或修改版的源代码和可执行程序。再分发时须保留适用的版权声明、本协议及第三方许可声明，并向接收者提供同等的使用、修改和免费再分发权利。分发修改版时须标明修改者、修改日期和主要改动，不得将修改版冒充官方版本。
+
+分发可执行程序时，须同时提供对应版本的完整源代码及构建说明，或在分发处提供可免费取得这些材料的有效链接。仅供自己使用的修改无需公开。
+
+三、未经授权禁止收费转售
+
+未经软件著作权人事先书面授权，任何个人或组织不得出售、转售本软件的原版、修改版或其受本协议约束的实质性部分，也不得以收取下载费、激活费、会员费、强制打赏或捆绑销售等方式，变相要求接收者付费才能取得软件副本或使用许可。更名、换标、重新编译、重新打包或注明原作者均不免除本条义务。
+
+本条仅针对软件副本或使用许可的有偿提供。独立的教学、技术支持、数据分析或咨询服务收费本身不构成软件转售。涉及商业使用时仍适用第四条。
+
+四、商业使用与其他授权
+
+商业用户请在使用前通过 GeoChemLens 官方发布页联系维护者，说明用途、使用范围及是否涉及再分发。具体许可条件由权利人根据使用场景另行确定。联系维护者本身不代表已获收费转售授权。权利人保留另行提供其他许可的权利。
+
+五、既有许可与第三方权利
+
+本协议不追溯改变已按 MIT 等许可取得的权利。先前以 MIT 许可提供的代码仍适用原许可，相关声明见 references/legacy-MIT.txt。第三方软件、数据和其他材料按各自的许可和署名要求使用。本协议不限制适用法律规定不得排除的权利。
+
+六、免责声明
+
+在适用法律允许的范围内，本软件按现状提供，权利人不保证其适用于特定目的或计算结果完全无误。用户应根据原始数据和方法独立核验重要结果。中英文文本如有歧义，以中文为准。
+
+
+GeoChemLens Software License 1.0
+
+Copyright (c) 2026 StrataLab contributors
+Copyright (c) 2026 GeoChemLens contributors
+
+1. Scope and free use
+
+This license covers the parts of the accompanying GeoChemLens source code, executables and documentation that the rights holders may license under these terms. The rights holders grant a worldwide, nonexclusive license to download, install, run, copy and modify the software free of charge for personal noncommercial use, academic research, teaching, official government work and other nonprofit purposes. Section 4 applies to commercial use.
+
+Users may publish results and figures in papers, theses, teaching materials and research reports. Paying publication fees or publishing academic work with a commercial publisher does not by itself constitute software resale. This license gives the rights holders no rights in user data or research results. Please consider citing GeoChemLens and the version used.
+
+2. Free sharing and modification
+
+You may redistribute original or modified source code and executables free of charge. Retain applicable copyright notices, this license and third-party notices. Give recipients the same rights to use, modify and redistribute the software free of charge. Identify who made any changes, when and what changed. Do not present a modified version as an official release.
+
+When distributing executables, include the complete corresponding source code and build instructions or provide a working link at the point of distribution where recipients can obtain them free of charge. Private modifications need not be published.
+
+3. No unauthorized paid resale
+
+Without prior written authorization from the software copyright holders, no person or organization may sell or resell the original software, a modified version or any substantial part covered by this license. This includes making payment a condition of obtaining a copy or a license through download fees, activation fees, memberships, mandatory donations or paid bundles. Renaming, rebranding, recompiling, repackaging or crediting the authors does not remove this restriction.
+
+This restriction applies to supplying software copies or licenses for payment. Charging separately for teaching, technical support, data analysis or consulting does not by itself constitute software resale. Section 4 still applies to commercial use.
+
+4. Commercial use and other licenses
+
+Commercial users should contact the maintainers through the official GeoChemLens release page before use. Describe the intended use, scope and any planned redistribution. The rights holders determine licensing terms for each use case. Contact alone does not authorize paid resale. The rights holders may offer separate licenses.
+
+5. Existing licenses and third-party rights
+
+This license does not retroactively change rights already granted under the MIT License or other licenses. Previously MIT-licensed code remains available under its original terms. See references/legacy-MIT.txt for the notice. Third-party software, data and other materials retain their own licenses and attribution requirements. This license does not limit rights that applicable law makes nonwaivable.
+
+6. Disclaimer
+
+To the extent permitted by law, the software is provided as is, without warranty of fitness for a particular purpose or error-free results. Users should independently verify important results against the original data and methods. If the two texts differ in meaning, the Chinese text controls.
